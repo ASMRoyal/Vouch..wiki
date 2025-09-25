@@ -1,0 +1,1 @@
+go to [How-To?](https://github.com/ASMRoyal/Vouch./wiki/How-to%3F) for informations
